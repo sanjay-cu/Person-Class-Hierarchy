@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #cceeff;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+.heading {
+  font-style: italic;
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #003366;
+}
+
+.form {
+  margin-bottom: 30px;
+}
+
+.form input,
+.form select {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid #999;
+}
+
+.form button {
+  padding: 8px 15px;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background-color: #005f99;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  width: 230px;
+  border-radius: 10px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.delete-btn {
+  margin-top: 10px;
+  padding: 6px 10px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
+
+.footer {
+  margin-top: 40px;
+  font-weight: bold;
+  color: #003366;
+}
